@@ -1,0 +1,14 @@
+question = ["What is the capital of india?",
+            "Delhi","Mumbai","chennai","Kolkata",4],
+print(question)
+user = str(input("Enter your choice:"))
+if(user == "Delhi"):
+    print("You answer is correct")
+    score =1000
+    print("your current amount is",score)
+
+else:
+    print("Your answer is wrong!")
+    score =100
+    print("Your current amount is",score)
+    print("/n")
